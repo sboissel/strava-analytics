@@ -1,4 +1,5 @@
 activity_id,name,type,gear_id,date,distance_miles,moving_time_min,elapsed_time_min,elevation_gain_ft,avg_pace,avg_pace_sec,max_pace,max_pace_sec,start_lat,start_lng,avg_hr,max_hr,%_easy,mt_min_easy,mt_min_hard,hr_zone_1_sec,hr_zone_2_sec,hr_zone_3_sec,hr_zone_4_sec,hr_zone_5_sec,race,race_distance
+21452792080,Morning Run,Run,g33031356,2026-12-24T09:54:27Z,4.91,00:53:54,00:58:29,426.51,10:58,658,05:59,359,49.936637,8.209177,136.6,167,76.6,40.8,12.4,37.0,2411.0,694.0,53.0,0.0,False,
 21441048591,Morning Run,Run,g33031356,2026-12-23T09:12:00Z,4.86,00:50:20,00:52:06,318.24,10:21,621,05:31,331,49.936763,8.209923,141.4,172,59.3,29.6,20.3,124.0,1652.0,781.0,432.0,6.0,False,
 21421558146,Afternoon Run,Run,g33031350,2026-12-21T15:06:22Z,4.96,00:50:00,00:50:40,295.28,10:05,605,05:56,356,49.936767,8.20837,137.4,152.0,66.7,33.3,16.7,94.0,1905.0,1000.0,0.0,0.0,False,
 21419213344,Lunch Workout,Run,g33031350,2026-12-20T10:42:03Z,4.49,00:43:41,00:46:06,407.81,09:44,584,05:18,318,49.935799,8.2095,,,,,,,,,,,False,
